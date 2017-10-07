@@ -1,5 +1,7 @@
 Welcome to the pepperscript wiki!
 
+
+
 **the goal of pepperscript:**
 
 pepperscript is a experimental language. It's goal is for accelebrate the system design and for automatic deduce for some clear area. 
